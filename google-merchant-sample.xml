@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:g="http://base.google.com/ns/1.0" version="2.0">
+    <channel>
+        <item>
+            <g:id>150</g:id>
+            <g:title>Pack Mug &amp; Framed Poster</g:title>
+            <g:description>A stylish home accessory pack including a mug and a framed poster.</g:description>
+            <link>http://www.dataforceapi.com/home-accessories/15-pack-mug-framed-poster.html</link>
+            <g:image_link>http://www.dataforceapi.com/23-large_default/pack-mug-framed-poster.jpg</g:image_link>
+            <g:availability>in stock</g:availability>
+            <g:price>35.2 TRY</g:price>
+            <g:sale_price>35.1 TRY</g:sale_price>
+            <g:google_product_category>Accessories &gt; Home Accessories</g:google_product_category>
+            <g:brand>YourBrand</g:brand>
+            <g:gtin>9876543210123</g:gtin>
+        </item>
+        <item>
+            <g:id>1_black0</g:id>
+            <g:title>Hummingbird Printed T-Shirt</g:title>
+            <g:description>A comfortable, high-quality t-shirt with a hummingbird print. Available in black.</g:description>
+            <link>http://www.dataforceapi.com/men?id=1&amp;size=s&amp;color=black</link>
+            <g:image_link>http://www.dataforceapi.com/1-large_default/hummingbird-printed-t-shirt.jpg</g:image_link>
+            <g:availability>in stock</g:availability>
+            <g:price>24.0 TRY</g:price>
+            <g:sale_price>19.13 TRY</g:sale_price>
+            <g:google_product_category>Clothes &gt; Men</g:google_product_category>
+            <g:brand>YourBrand</g:brand>
+            <g:gtin>1234567890123</g:gtin>
+        </item>
+    </channel>
+</rss>
